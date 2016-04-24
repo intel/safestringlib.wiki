@@ -9,7 +9,7 @@ Microsoft Windows provides a set of safe routines to replace the banned C librar
 The Safe String Library contains replacements for these SDL banned C functions and are created to avoid or prevent serious security vulnerabilities (e.g. buffer overflows, string format attacks, conversion overflows/underflows, etc.). The Safe String Library was originally developed by Cisco, and made available as a <a href=http://safeclib.sourceforge.net/>Source Forge project</a>. Support and development on this library had ceased, so  Intel's Security Center of Excellence (SeCoE) updated the Cisco library, adding additional routines and providing additional unit test functions. The Safe String Library is Intel's open source release of this updated Cisco library.
 
 ### The Banned C Library Functions
-<b><I>Linux-type<I/></b> operating systems provide a base C library that includes many of the SDL banned functions. The specific list of banned functions is provided in the table below. These functions​ should not be used, but instead replacement functions should be utilized from The Safe String Library (see details below).
+<b><I>Linux-type<I/></b> operating systems provide a base C library that includes many of the SDL banned functions. The specific list of banned functions is provided in this <a href=https://github.com/01org/safestringlib/wiki/SDL-List-of-Banned-Functions>table</a>. These functions​ should not be used, but instead replacement functions should be utilized from The Safe String Library (see details on the API pages).
 
 
 
