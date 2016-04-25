@@ -101,6 +101,6 @@ getwd()<br/></th>
 <td rowspan="1">​use getcwd() instead because it checks the buffer size</td>
 </tr>
 <tr><th rowspan="1" colspan="1" text-align: left">
-<b>wctomb()<br/>wcrtomb()<br/>wcstombs()<br/>wcsrtombs()<br/>wcsnrtombs()</b>
+<b>wctomb()<br/>wcrtomb()<br/>wcstombs()<br/>wcsrtombs()<br/>wcsnrtombs()<br/></b>
 </th>
-<td rowspan="1">​The wide-character to multi-byte string conversion routines can create buffer overflows, but currently no alternatives are provided. If it is determined that alternatives are needed for Intel code, these will be added to the SeCoE library extensions.&#160;</td></tr></tbody></table>
+<td rowspan="1">​The wide-character to multi-byte string conversion routines can create buffer overflows, but currently no alternatives are provided. If enough requests are made that alternatives are needed, these may be added to the library extensions.</td></tr></tbody></table>
