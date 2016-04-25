@@ -36,7 +36,7 @@ wcstok()
 ​<b>strcat() strncat() <br/>
 wcscat() wcsncat()</b>
 </th>
-<td>strcat_s(), <a href=https://github.com/01org/safestringlib/wiki/API-Reference/_edit#name-strncat_s>​strncat_s()</a>, <strong>strlcat()</strong><br/>wcscat_s(), wcsncat_s()</td>
+<td>strcat_s(), <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strncat_s>​strncat_s()</a>, <strong>strlcat()</strong><br/>wcscat_s(), wcsncat_s()</td>
 </tr>
 <tr style="text-align: left">
 <th rowspan="1" colspan="1">
