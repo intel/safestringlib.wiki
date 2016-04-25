@@ -31,7 +31,9 @@ The following list of functions in the table includes the recommended replacemen
 <tr class="ms-rteTableOddRow-default"><th class="ms-rteForeColor-3 ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="text-decoration: none; text-align: left"><span style="text-decoration: none">​</span><b class="ms-rteFontFace-5 ms-rteForeColor-3" style="font-size: 16px; text-decoration: none">memmove() wmemmove()</b></th>
 <td class="ms-rteTableOddCol-default">​memmove_s() wmemmove_s()</td></tr>
 <tr class="ms-rteTableEvenRow-default"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="text-align: left"><b class="ms-rteFontFace-5 ms-rteThemeForeColor-5-3" style="font-size: 16px; text-decoration: none">memcmp() wmemcmp()</b><br/></th>
-<td class="ms-rteTableOddCol-default" rowspan="1">​memcmp_s() wmemcmp_s()</td></tr>
+<td rowspan="1">
+<a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-memcmp_s>​memcmp_s()</a> wmemcmp_s()</td>
+</tr>
 <tr class="ms-rteTableOddRow-default"><th class="ms-rteThemeForeColor-5-3 ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="text-decoration: none; text-align: left"><b class="ms-rteFontFace-5 ms-rteThemeForeColor-5-3" style="font-size: 16px; text-decoration: none; text-align: left">me​mset() wmemset()</b><span style="text-decoration: none">​</span></th>
 <td class="ms-rteTableOddCol-default" rowspan="1">​memset_s() wmemset_s()</td></tr>
 <tr class="ms-rteTableEvenRow-default"><th class="ms-rteFontFace-5 ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="font-size: 16px; text-align: left">​<span>gets()</span></th>
