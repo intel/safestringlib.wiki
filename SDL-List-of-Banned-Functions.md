@@ -90,7 +90,7 @@ vswprintf()</b></th>
 <b>snprintf()<br/>
 vsnprintf()</b>
 </th>
-<td rowspan="1">​Consider using a wrapper function that avoids the vargs construct and uses compile-time checks on the parameters passed into snprintf(). See example functions in the SeCoE&#160;Safe String library.&#160;&#160;</td>
+<td rowspan="1">​Consider using a wrapper function that avoids the vargs construct and uses compile-time checks on the parameters passed into snprintf(). See example functions in the Safe String library.&#160;&#160;</td>
 </tr>
 <tr><th rowspan="1" colspan="1" text-align: left">​realpath()
 </th>
