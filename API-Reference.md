@@ -124,14 +124,14 @@ The stpcpy_s function copies the string pointed to by src (including the termina
       err      the error code upon error, or EOK if successful
 
 <B>OUTPUT PARAMETERS:</B><br/>
-   dest      updated<br/>
-   err       updated as follows:<br/>
-             *   EOK        successful operation, the characters in src were copied into dest and the result is null terminated.
-             *   ESNULLP    NULL pointer
-             *   ESZEROL    zero length
-             *   ESLEMAX    length exceeds max limit
-             *   ESOVRLP    strings overlap
-             *   ESNOSPC    not enough space to copy src
+      dest      updated<br/>
+      err       updated as follows:<br/>
+ *   EOK        successful operation, the characters in src were copied into dest and the result is null terminated.
+ *   ESNULLP    NULL pointer
+ *   ESZEROL    zero length
+ *   ESLEMAX    length exceeds max limit
+ *   ESOVRLP    strings overlap
+ *   ESNOSPC    not enough space to copy src
  
 <B>RUNTIME CONSTRAINTS:</B><br/>
  *    Neither dest nor src shall be a null pointer.
