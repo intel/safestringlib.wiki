@@ -14,11 +14,21 @@ The following list of functions in the table includes the recommended replacemen
 <tr  style="text-align: left">
 <th rowspan="1" colspan="1">
 ​<b>scanf()<br/>wscanf()<br/>sscanf()<br/>swscanf()<br/>vscanf()<br/>vsscanf()</b></th>
-<td>​use fgets() instand of scanf() functions</td></tr>
-<tr style="text-align: left"><th rowspan="1" colspan="1<b class="ms-rteFontFace-5" style="font-size: 16px"><span>strlen() <span class="ms-rteForeColor-3" style="text-decoration: none">wcslen()</span></span></b>
+<td>​use fgets() instand of scanf() functions</td>
+</tr>
+<tr style="text-align: left">
+<th rowspan="1" colspan="1">
+<b>strlen() wcslen()</b>
 </th>
-<td>​strnlen_s() &#160;wcsnlen_s()</td></tr>
-<tr class="ms-rteTableEvenRow-default" style="text-align: left"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1">​<span class="ms-rteFontFace-5" style="font-size: 16px">​</span><b class="ms-rteFontFace-5" style="font-size: 16px">strtok() <span class="ms-rteForeColor-3" style="text-decoration: none">strtok_r()<span style="text-decoration: none"> </span></span><span class="ms-rteForeColor-3" style="text-decoration: none">wcstok()</span></b></th>
+<td>​<a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strnlen_s>strnlen_s()</a><br/>
+wcsnlen_s()</td>
+</tr>
+<tr style="text-align: left">
+<th rowspan="1" colspan="1">
+<b>strtok() 
+strtok_r()
+wcstok()
+</b></th>
 <td class="ms-rteTableOddCol-default">​strtok_s()</td></tr>
 <tr class="ms-rteTableOddRow-default" style="text-align: left"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1">​<b class="ms-rteFontFace-5" style="font-size: 16px">strcat() strncat() <br/><span class="ms-rteForeColor-3" style="text-decoration: none">wcscat() wcsncat()</span></b></th>
 <td class="ms-rteTableOddCol-default">strcat_s()&#160;​strncat_s(), <strong>strlcat()</strong><br/>wcscat_s()&#160;wcsncat_s()</td></tr>
