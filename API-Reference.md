@@ -47,6 +47,58 @@ The strcpy_s function copies the string pointed to by src (including the termina
     strcat_s(), strncat_s(), strncpy_s()<br/>
 
 ***
+### NAME: strncpy_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_str_lib.h"
+     errno_t
+     strncpy_s(char *dest, rsize_t dmax, const char *src, rsize_t slen)
+``` 
+<B>DESCRIPTION:</B> <br/>
+The strncpy_s function copies not more than slen successive characters (characters that follow a null character are not copied) from the array pointed to by src to the array pointed to by dest. If no null character was copied from src, then dest[n] is set to a null character.<br/>
+All elements following the terminating null character (if any) written by strncpy_s in the array of dmax characters pointed to by dest take on the null value when strncpy_s returns.
+
+<B>EXTENSION TO:</B><br/>
+    ISO/IEC JTC1 SC22 WG14 N1172, Programming languages, environments and system software <br/>
+    interfaces, Extensions to the C Library, Part I: Bounds-checking interfaces<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+     dest      pointer to string that will be replaced by src.
+               The resulting string is null terminated.
+
+     dmax      restricted maximum length of the resulting dest,
+               including the null
+ 
+     src       pointer to the string that will be copied
+               to string dest
+ 
+     slen      the maximum number of characters to copy from src
+
+<B>OUTPUT PARAMETERS:</B><br/>
+   dest      updated with src string<br/>
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *    Neither dmax nor slen shall be equal to zero.
+ *    Neither dmax nor slen shall be equal zero.
+ *    Neither dmax nor slen shall be greater than RSIZE_MAX_STR.
+ *    If slen is either greater than or equal to dmax, then dmax should be more than strnlen_s(src,dmax)
+ *    Copying shall not take place between objects that overlap.
+ *    If there is a runtime-constraint violation, then if dest is not a null pointer and dmax greater than RSIZE_MAX_STR, then strncpy_s nulls dest.
+
+<B>RETURN VALUE:</B><br/>
+ *    EOK        successful operation, the characters in src were copied to dest and the result is null terminated.
+ *    ESNULLP    NULL pointer
+ *    ESZEROL    zero length
+ *    ESLEMAX    length exceeds max limit
+ *    ESOVRLP    strings overlap
+ *    ESNOSPC    not enough space to copy src
+
+<B>ALSO SEE:</B><br/>
+    strcat_s(), strncat_s(), strcpy_s()<br/>
+
+***
 ### NAME: strcat_s
 
 <B>SYNOPSIS:</B><br/>
