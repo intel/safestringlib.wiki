@@ -75,19 +75,17 @@ All elements following the terminating null character (if any) written by strcat
  
      src       pointer to the string that will be concatenaed
                to string dest
- 
-     slen      maximum characters to append
 
 <B>OUTPUT PARAMETERS:</B><br/>
-   dest      updated string<br/>
+   dest      is updated<br/>
  
 <B>RUNTIME CONSTRAINTS:</B><br/>
  *    Neither dest nor src shall be a null pointer
  *    dmax shall not equal zero
  *    dmax shall not be greater than RSIZE_STR_MAX
  *    dmax shall be greater than strnlen_s(src,m).
- *    Copying shall not takeplace between objects that overlap
- *    If there is a runtime-constraint violation, then if dest is not a null pointer and dmax is greater than zero and not greater thanRSIZE_MAX, then strncat_s sets dest[0] to the null character.
+ *    Copying shall not take place between objects that overlap
+ *    If there is a runtime-constraint violation, then if dest is not a null pointer and dmax is greater than zero and not greater than RSIZE_MAX, then strcat_s nulls dest.
 
 <B>RETURN VALUE:</B><br/>
  *     EOK        successful operation, all the characters from src were appended to dest and the result in dest is null terminated.
@@ -97,7 +95,7 @@ All elements following the terminating null character (if any) written by strcat
  *     ESUNTERM   dest not terminated
  
 <B>ALSO SEE:</B><br/>
-    strncat_s<br/>
+    strncat_s(), strcpy_s(), strncpy_s()<br/>
 
 ***
 ### NAME: strncat_s
