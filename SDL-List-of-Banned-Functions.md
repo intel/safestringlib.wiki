@@ -42,7 +42,7 @@ wcscat() wcsncat()</b>
 <th rowspan="1" colspan="1">
 ​<b>strcpy() strncpy()<br/>
 wcscpy() wcsncpy()</b></th>
-<td>​strcpy_s() strncpy_s(), <strong>strlcpy()</strong><br/>
+<td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strcpy_s>​strcpy_s()</a> strncpy_s(), <strong>strlcpy()</strong><br/>
 wc​scpy_s() wcsncpy_s()<br/></td>
 </tr>
 <tr class="ms-rteTableOddRow-default" style="text-align: left"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1">​​<b class="ms-rteFontFace-5" style="font-size: 16px">memcpy() <span class="ms-rteForeColor-3" style="text-decoration: none">wmemcpy()</span></b></th>
