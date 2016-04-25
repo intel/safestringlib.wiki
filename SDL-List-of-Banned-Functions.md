@@ -4,7 +4,7 @@ The following list of functions in the table includes the recommended replacemen
 <tbody>
 <tr>
 <th rowspan="1" colspan="1">​Banned Function</th>
-<th rowspan="1" colspan="1">Replacement Function​</th></tr>
+<th rowspan="1" colspan="1">Replacement Function​&nbsp;​&nbsp;​&nbsp;​&nbsp;​&nbsp; </th></tr>
 <tr style="text-align: left">
 <th rowspan="1" colspan="1" style="font-size: 16px">
 <span>​alloca()<br/>_alloca()</span>
