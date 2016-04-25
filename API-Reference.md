@@ -194,27 +194,29 @@ In all cases, the strtok_s function stores sufficient information in the pointer
 <B>EXAMPLES:</B><br/>
 [1] Sequencial strtok_s() calls to tokenize a string<br/>
 ```C
-     String to tokenize str1 = ",.:*one,two;three,;four*.*.five-six***"
-            len=38
-     String of delimiters str2 = ",.;*"
+     // String to tokenize 
+     str1 = ",.:*one,two;three,;four*.*.five-six***";   // len=38
+     
+     // String of delimiters 
+     str2 = ",.;*";
  
      p2tok = strtok_s(str1, &len, str2, &p2str);
-     token -one-  remaining -two;three,;four*.*.five-six***- len=30
+     // token -one-  remaining -two;three,;four*.*.five-six***- len=30
  
      p2tok = strtok_s(NULL, &len, str2, &p2str);
-     token -two-  remaining -three,;four*.*.five-six***- len=26
+     // token -two-  remaining -three,;four*.*.five-six***- len=26
  
      p2tok = strtok_s(NULL, &len, str2, &p2str);
-     token -three-  remaining -;four*.*.five-six***- len=20
+     // token -three-  remaining -;four*.*.five-six***- len=20
  
      p2tok = strtok_s(NULL, &len, str2, &p2str);
-     token -four-  remaining -.*.five-six***- len=14
+     // token -four-  remaining -.*.five-six***- len=14
  
      p2tok = strtok_s(NULL, &len, str2, &p2str);
-     token -five-six-  remaining -**- len=2
+     // token -five-six-  remaining -**- len=2
  
      p2tok = strtok_s(NULL, &len, str2, &p2str);
-     token -(null)-  remaining -**- len=0
+     // token -(null)-  remaining -**- len=0
  ```
  
  [2] While loop with same entry data as [1]<br/>
