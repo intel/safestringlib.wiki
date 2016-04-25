@@ -13,8 +13,7 @@ The following list of functions in the table includes the recommended replacemen
 </tr>
 <tr  style="text-align: left">
 <th rowspan="1" colspan="1">
-​<b><span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 115%">scanf()</span></b>
-<span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 115%">&#160;<b>wscanf()</b>&#160;<b>sscanf()</b>&#160;<br/><b>swscanf()&#160;</b></span><b class="ms-rteForeColor-3" style="text-decoration: none"><span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 115%">vscanf()&#160;vsscanf()&#160;</span></b></th>
+​<b>scanf()<br/>wscanf()<br/>sscanf()<br/>swscanf()<br/>vscanf()<br/>vsscanf()</b></th>
 <td>​use fgets() instand of scanf() functions</td></tr>
 <tr style="text-align: left"><th rowspan="1" colspan="1<b class="ms-rteFontFace-5" style="font-size: 16px"><span>strlen() <span class="ms-rteForeColor-3" style="text-decoration: none">wcslen()</span></span></b>
 </th>
