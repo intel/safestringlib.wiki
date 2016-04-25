@@ -232,4 +232,88 @@ Otherwise, the strnlen_s function returns the number of characters that precede 
 
 <B>ALSO SEE:</B><br/>
     memcpy16_s(), memcpy32_s(), memmove_s(), memmove16_s(), memmove32_s()<br/>
+
 ***
+###NAME: wcsnlen_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_str_lib.h"
+     rsize_t
+     wcsnlen_s(const wchar_t *dest, rsize_t dmax)
+``` 
+<B>DESCRIPTION:</B> <br/>
+    The wcsnlen_s function computes the length of the wide character string pointed to by dest.<br/>
+
+<B>EXTENSION TO:</B><br/>
+    ISO/IEC JTC1 SC22 WG14 N1172, Programming languages, environments and system software <br/>
+    interfaces, Extensions to the C Library, Part I: Bounds-checking interfaces<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+    dest      pointer to wide character string
+
+    dmax      restricted maximum length
+
+<B>OUTPUT PARAMETERS:</B><br/>
+   none<br/>
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *    dest shall not be a null pointer
+ *    dmax shall not be greater than RSIZE_MAX_STR
+ *    dmax shall not equal zero
+
+<B>RETURN VALUE:</B><br/>
+The function returns the number of wide characters in the string pointed to by dest, excluding  the terminating null character. If dest is NULL, then wcsnlen_s returns 0.<br/>
+Otherwise, the wcsnlen_s function returns the number of wide characters that precede the terminating null character. If there is no null character in the first dmax characters of dest then wcsnlen_s returns dmax. At most the first dmax characters of dest are accessed by wcsnlen_s.
+ 
+<B>ALSO SEE:</B><br/>
+    strnlen_s, strnterminate_s()<br/>
+
+***
+### NAME: wcscpy_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_str_lib.h"
+     errno_t
+     wcscpy_s(wchar_t* dest, rsize_t dmax, const wchar_t* src)
+``` 
+<B>DESCRIPTION:</B> <br/>
+The wcscpy_s function copies the wide character string pointed to by src (including the terminating null character) into the array pointed to by dest. All elements following the terminating null character (if any) written by strcpy_s in the array of dmax characters pointed to by dest are nulled when wcscpy_s returns.
+
+<B>EXTENSION TO:</B><br/>
+    ISO/IEC JTC1 SC22 WG14 N1172, Programming languages, environments and system software <br/>
+    interfaces, Extensions to the C Library, Part I: Bounds-checking interfaces<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+      dest      pointer to string that will be replaced by src.
+ 
+      dmax      restricted maximum length of dest
+ 
+      src       pointer to the wide character string that will be copied to dest
+
+<B>OUTPUT PARAMETERS:</B><br/>
+   dest      updated<br/>
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *    Neither dest nor src shall be a null pointer.
+ *    dmax shall not be greater than RSIZE_MAX_STR.
+ *    dmax shall not equal zero.
+ *    dmax shall be greater than wcsnlen_s(src, dmax).
+ *    Copying shall not take place between objects that overlap.
+ *    If there is a runtime-constraint violation, then if dest is not a null pointer and destmax is greater than zero and not greater than RSIZE_MAX_STR, then wcscpy_s nulls dest.
+
+<B>RETURN VALUE:</B><br/>
+ *    EOK        successful operation, the characters in src were copied into dest and the result is null terminated.
+ *    ESNULLP    NULL pointer
+ *    ESZEROL    zero length
+ *    ESLEMAX    length exceeds max limit
+ *    ESOVRLP    strings overlap
+ *    ESNOSPC    not enough space to copy src 
+
+<B>ALSO SEE:</B><br/>
+    strcpy_s, strcat_s(), strncat_s(), strncpy_s(), wcscat_s()
+***
+
