@@ -1,6 +1,52 @@
 # API Reference Pages
 
 ***
+### NAME: strcpy_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_mem_lib.h"
+     errno_t
+     strcpy_s(char *dest, rsize_t dmax, const char *src)
+``` 
+<B>DESCRIPTION:</B> <br/>
+The strcpy_s function copies the string pointed to by src (including the terminating null character) into the array pointed to by dest. All elements following the terminating null character (if any) written by strcpy_s in the array of dmax characters pointed to by dest are nulled when strcpy_s returns.<br/>
+
+<B>EXTENSION TO:</B><br/>
+    ISO/IEC JTC1 SC22 WG14 N1172, Programming languages, environments and system software <br/>
+    interfaces, Extensions to the C Library, Part I: Bounds-checking interfaces<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+      dest      pointer to string that will be replaced by src.
+ 
+      dmax      restricted maximum length of dest
+ 
+      src       pointer to the string that will be copied to dest
+
+<B>OUTPUT PARAMETERS:</B><br/>
+   dest      updated<br/>
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *    Neither dest nor src shall be a null pointer.
+ *    dmax shall not be greater than RSIZE_MAX_STR.
+ *    dmax shall not equal zero.
+ *    dmax shall be greater than strnlen_s(src, dmax).
+ *    Copying shall not take place between objects that overlap.
+ *    If there is a runtime-constraint violation, then if dest is not a null pointer and destmax is greater than zero and not greater than RSIZE_MAX_STR, then strcpy_s nulls dest.
+
+<B>RETURN VALUE:</B><br/>
+ *    EOK        successful operation, the characters in src were copied into dest and the result is null terminated.
+ *    ESNULLP    NULL pointer
+ *    ESZEROL    zero length
+ *    ESLEMAX    length exceeds max limit
+ *    ESOVRLP    strings overlap
+ *    ESNOSPC    not enough space to copy src 
+
+<B>ALSO SEE:</B><br/>
+    strcat_s(), strncat_s(), strncpy_s()<br/>
+
+***
 ### NAME: strncat_s
 
 <B>SYNOPSIS:</B><br/>
