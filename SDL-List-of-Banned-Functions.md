@@ -29,11 +29,22 @@ wcsnlen_s()</td>
 strtok_r()
 wcstok()
 </b></th>
-<td class="ms-rteTableOddCol-default">​strtok_s()</td></tr>
-<tr class="ms-rteTableOddRow-default" style="text-align: left"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1">​<b class="ms-rteFontFace-5" style="font-size: 16px">strcat() strncat() <br/><span class="ms-rteForeColor-3" style="text-decoration: none">wcscat() wcsncat()</span></b></th>
-<td class="ms-rteTableOddCol-default">strcat_s()&#160;​strncat_s(), <strong>strlcat()</strong><br/>wcscat_s()&#160;wcsncat_s()</td></tr>
-<tr class="ms-rteTableEvenRow-default" style="text-align: left"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1">​<b class="ms-rteFontFace-5" style="font-size: 16px">strcpy() strncpy()<br/><span class="ms-rteForeColor-3" style="text-decoration: none">wcscpy() wcsncpy()</span></b></th>
-<td class="ms-rteTableOddCol-default">​strcpy_s() strncpy_s(), <strong>strlcpy()</strong><br/>wc​scpy_s() wcsncpy_s()<br/></td></tr>
+<td>​strtok_s()</td>
+</tr>
+<tr style="text-align: left">
+<th rowspan="1" colspan="1">
+​<b>strcat() strncat() <br/>
+wcscat() wcsncat()</b>
+</th>
+<td>strcat_s(), <a href=https://github.com/01org/safestringlib/wiki/API-Reference/_edit#name-strncat_s>​strncat_s()</a>, <strong>strlcat()</strong><br/>wcscat_s(), wcsncat_s()</td>
+</tr>
+<tr style="text-align: left">
+<th rowspan="1" colspan="1">
+​<b>strcpy() strncpy()<br/>
+wcscpy() wcsncpy()</b></th>
+<td>​strcpy_s() strncpy_s(), <strong>strlcpy()</strong><br/>
+wc​scpy_s() wcsncpy_s()<br/></td>
+</tr>
 <tr class="ms-rteTableOddRow-default" style="text-align: left"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1">​​<b class="ms-rteFontFace-5" style="font-size: 16px">memcpy() <span class="ms-rteForeColor-3" style="text-decoration: none">wmemcpy()</span></b></th>
 <td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-memcpy_s>​memcpy_s()</a> wmemcpy_s()</td>
 </tr>
