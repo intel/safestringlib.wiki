@@ -1,6 +1,43 @@
 # API Reference Pages
 
 ***
+### NAME: strnlen_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_mem_lib.h"
+     rsize_t
+     strnlen_s(const char *dest, rsize_t dmax)
+``` 
+<B>DESCRIPTION:</B> <br/>
+    The strnlen_s function computes the length of the string pointed to by dest.<br/>
+
+<B>EXTENSION TO:</B><br/>
+    ISO/IEC JTC1 SC22 WG14 N1172, Programming languages, environments and system software <br/>
+    interfaces, Extensions to the C Library, Part I: Bounds-checking interfaces<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+    dest      pointer to string
+
+    dmax      restricted maximum length
+
+<B>OUTPUT PARAMETERS:</B><br/>
+   none<br/>
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *    dest shall not be a null pointer
+ *    dmax shall not be greater than RSIZE_MAX_STR
+ *    dmax shall not equal zero
+
+<B>RETURN VALUE:</B><br/>
+ The function returns the string length, excluding  the terminating null character.  If dest is NULL, then strnlen_s returns 0.<br/>
+Otherwise, the strnlen_s function returns the number of characters that precede the terminating null character. If there is no null character in the first dmax characters of dest then strnlen_s returns dmax. At most the first dmax characters of dest are accessed by strnlen_s.
+ 
+<B>ALSO SEE:</B><br/>
+    strnterminate_s()<br/>
+
+***
 ### NAME: memcmp_s
 
 <B>SYNOPSIS:</B><br/>
@@ -22,7 +59,7 @@
 
     dest      pointer to memory to compare against
 
-    dmax      maximum length of dest, in bytess
+    dmax      maximum length of dest, in bytes
 
     src       pointer to the source memory to compare with dest
 
