@@ -30,7 +30,7 @@ The Safe String Library functions provides links to the API Reference page [This
 <b>strtok()<br/> 
 strtok_r()<br/>
 wcstok()</b></th>
-<td>​strtok_s()</td>
+<td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strtok_s>​strtok_s()</a></td>
 </tr>
 <tr style="text-align: left">
 <th rowspan="1" colspan="1">
