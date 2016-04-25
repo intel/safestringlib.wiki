@@ -1,13 +1,24 @@
 ### List of Banned Functions & Safe String Alternatives
 The following list of functions in the table includes the recommended replacement from the Safe Strings library, or for cases where an alternate library function is not available/appropriate, directions for using a function from the standard C library is provided. Banned functions in orange are new additions to the banned C list; functions in blue are not banned, but recommended to be replaced with safer alternatives.
-<table width="100%" class="ms-rteTable-default" cellspacing="0" style="font-size: 1em"><tbody><tr class="ms-rteTableHeaderRow-default"><th class="ms-rteTableHeaderFirstCol-default" rowspan="1" colspan="1">​Banned Function</th>
-<th class="ms-rteTableHeaderOddCol-default" rowspan="1" colspan="1">Replacement Function​</th></tr>
-<tr class="ms-rteTableOddRow-default" style="text-align: left"><th class="ms-rteFontFace-5 ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="font-size: 16px"><span>​alloca()&#160;_alloca()</span></th>
-<td class="ms-rteTableOddCol-default">​use malloc() or new() which create memory on the heap, instead of the alloc functions which allocate memory on the stack, as alloc can allow damage to stack frames</td></tr>
-<tr class="ms-rteTableEvenRow-default" style="text-align: left"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1">​<b><span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 115%">scanf()</span></b><span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 115%">&#160;<b>wscanf()</b>&#160;<b>sscanf()</b>&#160;<br/><b>swscanf()&#160;</b></span><b class="ms-rteForeColor-3" style="text-decoration: none"><span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 115%">vscanf()&#160;vsscanf()&#160;</span></b></th>
-<td class="ms-rteTableOddCol-default">​use fgets() instand of scanf() functions</td></tr>
-<tr class="ms-rteTableOddRow-default" style="text-align: left"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1"><span class="ms-rteFontFace-5" style="font-size: 16px">​</span><b class="ms-rteFontFace-5" style="font-size: 16px"><span>strlen() <span class="ms-rteForeColor-3" style="text-decoration: none">wcslen()</span></span></b> <p class="MsoNormal" style="margin: 0in 0in 0pt 0.5in"><span style="font-size: 12pt"></span>&#160;</p></th>
-<td class="ms-rteTableOddCol-default">​strnlen_s() &#160;wcsnlen_s()</td></tr>
+<table width="100%" cellspacing="0">
+<tbody>
+<tr>
+<th rowspan="1" colspan="1">​Banned Function</th>
+<th rowspan="1" colspan="1">Replacement Function​</th></tr>
+<tr style="text-align: left">
+<th rowspan="1" colspan="1" style="font-size: 16px">
+<span>​alloca()&#160;_alloca()</span>
+</th>
+<td>​use malloc() or new() which create memory on the heap, instead of the alloc functions which allocate memory on the stack, as alloc can allow damage to stack frames</td>
+</tr>
+<tr  style="text-align: left">
+<th rowspan="1" colspan="1">
+​<b><span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 115%">scanf()</span></b>
+<span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 115%">&#160;<b>wscanf()</b>&#160;<b>sscanf()</b>&#160;<br/><b>swscanf()&#160;</b></span><b class="ms-rteForeColor-3" style="text-decoration: none"><span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 115%">vscanf()&#160;vsscanf()&#160;</span></b></th>
+<td>​use fgets() instand of scanf() functions</td></tr>
+<tr style="text-align: left"><th rowspan="1" colspan="1<b class="ms-rteFontFace-5" style="font-size: 16px"><span>strlen() <span class="ms-rteForeColor-3" style="text-decoration: none">wcslen()</span></span></b>
+</th>
+<td>​strnlen_s() &#160;wcsnlen_s()</td></tr>
 <tr class="ms-rteTableEvenRow-default" style="text-align: left"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1">​<span class="ms-rteFontFace-5" style="font-size: 16px">​</span><b class="ms-rteFontFace-5" style="font-size: 16px">strtok() <span class="ms-rteForeColor-3" style="text-decoration: none">strtok_r()<span style="text-decoration: none"> </span></span><span class="ms-rteForeColor-3" style="text-decoration: none">wcstok()</span></b></th>
 <td class="ms-rteTableOddCol-default">​strtok_s()</td></tr>
 <tr class="ms-rteTableOddRow-default" style="text-align: left"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1">​<b class="ms-rteFontFace-5" style="font-size: 16px">strcat() strncat() <br/><span class="ms-rteForeColor-3" style="text-decoration: none">wcscat() wcsncat()</span></b></th>
