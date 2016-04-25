@@ -22,7 +22,7 @@ The following list of functions in the table includes the recommended replacemen
 <b>strlen()<br/>wcslen()</b>
 </th>
 <td>​<a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strnlen_s>strnlen_s()</a><br/>
-wcsnlen_s()</td>
+<a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wcsnlen_s>wcsnlen_s()</a></td>
 </tr>
 <tr style="text-align: left">
 <th rowspan="1" colspan="1">
@@ -44,7 +44,7 @@ wcscat()<br/>wcsncat()</b>
 wcscpy()<br/>wcsncpy()</b>
 </th>
 <td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strcpy_s>​strcpy_s()</a> strncpy_s(), <strong>strlcpy()</strong><br/>
-wc​scpy_s() wcsncpy_s()<br/></td>
+<a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wcscpy_s>wc​scpy_s()</a>, wcsncpy_s()<br/></td>
 </tr>
 <tr style="text-align: left">
 <th rowspan="1" colspan="1">
