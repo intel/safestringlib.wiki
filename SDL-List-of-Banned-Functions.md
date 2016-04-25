@@ -105,4 +105,4 @@ getwd()<br/></th>
 <tr><th rowspan="1" colspan="1" text-align: left">
 <b>wctomb()<br/>wcrtomb()<br/>wcstombs()<br/>wcsrtombs()<br/>wcsnrtombs()<br/></b>
 </th>
-<td rowspan="1">​The wide-character to multi-byte string conversion routines can create buffer overflows, but currently no alternatives are provided. If enough requests are made that alternatives are needed, these may be added to the library extensions.</td></tr></tbody></table>
+<td rowspan="1">​The wide-character to multi-byte string conversion routines can create buffer overflows, but currently no alternatives are provided. If enough requests are made that indicate these functions are in wide use and safer alternatives are needed, these functions may be added to the library extensions.</td></tr></tbody></table>
