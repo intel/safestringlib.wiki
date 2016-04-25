@@ -47,6 +47,59 @@ The strcpy_s function copies the string pointed to by src (including the termina
     strcat_s(), strncat_s(), strncpy_s()<br/>
 
 ***
+### NAME: strcat_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_str_lib.h"
+     errno_t
+     strcat_s(char *dest, rsize_t dmax, const char *src)
+``` 
+<B>DESCRIPTION:</B> <br/>
+The strcat_s function appends a copy of the string pointed to by src (including the terminating null character) to the end of the string pointed to by dest. The initial character from src overwrites the null character at the end of dest.<br/>
+All elements following the terminating null character (if any) written by strcat_s in the array of dmax characters pointed to by dest take unspecified values when strcat_s returns.<br/>
+
+<B>EXTENSION TO:</B><br/>
+    ISO/IEC JTC1 SC22 WG14 N1172, Programming languages, environments and system software <br/>
+    interfaces, Extensions to the C Library, Part I: Bounds-checking interfaces<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+    dest      pointer to string that will be extended by src
+              if dmax allows. The string is null terminated.
+              If the resulting concatenated string is less
+              than dmax, the remaining slack space is nulled.
+ 
+     dmax      restricted maximum length of the resulting dest,
+               including the null
+ 
+     src       pointer to the string that will be concatenaed
+               to string dest
+ 
+     slen      maximum characters to append
+
+<B>OUTPUT PARAMETERS:</B><br/>
+   dest      updated string<br/>
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *    Neither dest nor src shall be a null pointer
+ *    dmax shall not equal zero
+ *    dmax shall not be greater than RSIZE_STR_MAX
+ *    dmax shall be greater than strnlen_s(src,m).
+ *    Copying shall not takeplace between objects that overlap
+ *    If there is a runtime-constraint violation, then if dest is not a null pointer and dmax is greater than zero and not greater thanRSIZE_MAX, then strncat_s sets dest[0] to the null character.
+
+<B>RETURN VALUE:</B><br/>
+ *     EOK        successful operation, all the characters from src were appended to dest and the result in dest is null terminated.
+ *     ESNULLP    NULL pointer
+ *     ESZEROL    zero length
+ *     ESLEMAX    length exceeds max limit
+ *     ESUNTERM   dest not terminated
+ 
+<B>ALSO SEE:</B><br/>
+    strncat_s<br/>
+
+***
 ### NAME: strncat_s
 
 <B>SYNOPSIS:</B><br/>
@@ -97,7 +150,7 @@ All elements following the terminating null character (if any) written by strnca
  *     ESUNTERM   dest not terminated
  
 <B>ALSO SEE:</B><br/>
-    <br/>
+    strcat_s<br/>
 
 ***
 ### NAME: strnlen_s
