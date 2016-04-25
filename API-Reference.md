@@ -1,7 +1,7 @@
 # API Reference Pages
 
 ***
-<B>NAME:</B> memcmp_s<br/>
+### NAME: memcmp_s
 
 <B>SYNOPSIS:</B><br/>
 ```C
@@ -51,7 +51,7 @@
     memcmp16_s(), memcmp32_s()<br/>
 
 ***
-<B>NAME:</B> memcpy_s<br/>
+###NAME: memcpy_s
 
 <B>SYNOPSIS:</B><br/>
 ```C
