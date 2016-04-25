@@ -3,6 +3,8 @@ The Safe String Library is a C Library providing string and memory buffer routin
 
 The Secure Development Lifecycle (SDL) recommends that certain C Library functions not be used, because of their propensity to create buffer overflow vulnerabilities. It is not the routines themselves, but rather the lack of proper verification of the parameters, that cause the security issues. 
 
+Have questions? Need help? Go to the <a href=https://lists.01.org/mailman/listinfo/safestringlib>Safe String Mailing List</a>: https://lists.01.org/mailman/listinfo/safestringlib
+
 ### Background
 Microsoft Windows provides a set of safe routines to replace the banned C library functions as part of the StrSafe.h or SAFE CRT libraries. Details are published in the <a href=http://msdn.microsoft.com/en-us/library/bb288454.aspx>MSDN article: SDL Banned Function Calls</a>. However, this library cannot be used for cross-platform or Linux development.
 
