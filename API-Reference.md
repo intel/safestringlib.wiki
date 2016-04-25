@@ -99,6 +99,55 @@ All elements following the terminating null character (if any) written by strncp
     strcat_s(), strncat_s(), strcpy_s()<br/>
 
 ***
+### NAME: stpcpy_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_str_lib.h"
+     char *
+     stpcpy_s(char *dest, rsize_t dmax, const char *src, errno_t *err);
+``` 
+<B>DESCRIPTION:</B> <br/>
+The stpcpy_s function copies the string pointed to by src (including the terminating null character) into the array pointed to by dest. All elements following the terminating null character (if any) written by stpcpy_s in the array of dmax characters pointed to by dest are nulled when strcpy_s returns. The function returns a pointer to the end of the string in dest - that is to the null terminator of dest - upon return. If an error occurs, NULL is returned and err is set to the error encountered.<br/>
+
+<B>EXTENSION TO:</B><br/>
+    This extension is added to complement the specification of strcpy_s.<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+      dest      pointer to string that will be replaced by src.
+ 
+      dmax      restricted maximum length of dest
+ 
+      src       pointer to the string that will be copied to dest
+
+      err      the error code upon error, or EOK if successful
+
+<B>OUTPUT PARAMETERS:</B><br/>
+   dest      updated<br/>
+   err       updated as follows:<br/>
+             *   EOK        successful operation, the characters in src were copied into dest and the result is null terminated.
+             *   ESNULLP    NULL pointer
+             *   ESZEROL    zero length
+             *   ESLEMAX    length exceeds max limit
+             *   ESOVRLP    strings overlap
+             *   ESNOSPC    not enough space to copy src
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *    Neither dest nor src shall be a null pointer.
+ *    dmax shall not be greater than RSIZE_MAX_STR.
+ *    dmax shall not equal zero.
+ *    dmax shall be greater than strnlen_s(src, dmax).
+ *    Copying shall not take place between objects that overlap.
+ *    If there is a runtime-constraint violation, then if dest is not a null pointer and destmax is greater than zero and not greater than RSIZE_MAX_STR, then stpcpy_s nulls dest.
+
+<B>RETURN VALUE:</B><br/>
+ a char pointer to the terminating null at the end of dest<br/> 
+
+<B>ALSO SEE:</B><br/>
+    strcpy_s(), strcat_s(), strncat_s(), strncpy_s()<br/>
+
+***
 ### NAME: strcat_s
 
 <B>SYNOPSIS:</B><br/>
