@@ -33,8 +33,8 @@ wcstok()
 </tr>
 <tr style="text-align: left">
 <th rowspan="1" colspan="1">
-​<b>strcat() strncat() <br/>
-wcscat() wcsncat()</b>
+​<b>strcat()<br/>strncat()<br/>
+wcscat()<br/>wcsncat()</b>
 </th>
 <td>strcat_s(), <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strncat_s>​strncat_s()</a>, <strong>strlcat()</strong><br/>wcscat_s(), wcsncat_s()</td>
 </tr>
@@ -48,7 +48,12 @@ wc​scpy_s() wcsncpy_s()<br/></td>
 <tr class="ms-rteTableOddRow-default" style="text-align: left"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1">​​<b class="ms-rteFontFace-5" style="font-size: 16px">memcpy() <span class="ms-rteForeColor-3" style="text-decoration: none">wmemcpy()</span></b></th>
 <td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-memcpy_s>​memcpy_s()</a> wmemcpy_s()</td>
 </tr>
-<tr class="ms-rteTableEvenRow-default"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="text-align: left">​​<b class="ms-rteFontFace-5 ms-rteForeColor-3" style="font-size: 16px; text-decoration: none">stpcpy() stpncpy()<br/>wcpcpy() wcpncpy()</b></th>
+<tr><th rowspan="1" colspan="1" style="text-align: left">
+​​<b>stpcpy()<br/>
+stpncpy()<br/>
+wcpcpy()<br/>
+wcpncpy()</b>
+</th>
 <td class="ms-rteTableOddCol-default">​stpcpy_s() stpncpy_s()<br/>wcpcpy_s() wcpncpy_s()</td></tr>
 <tr class="ms-rteTableOddRow-default"><th class="ms-rteForeColor-3 ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="text-decoration: none; text-align: left"><span style="text-decoration: none">​</span><b class="ms-rteFontFace-5 ms-rteForeColor-3" style="font-size: 16px; text-decoration: none">memmove() wmemmove()</b></th>
 <td class="ms-rteTableOddCol-default">​memmove_s() wmemmove_s()</td></tr>
@@ -59,14 +64,31 @@ wc​scpy_s() wcsncpy_s()<br/></td>
 <tr class="ms-rteTableOddRow-default"><th class="ms-rteThemeForeColor-5-3 ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="text-decoration: none; text-align: left"><b class="ms-rteFontFace-5 ms-rteThemeForeColor-5-3" style="font-size: 16px; text-decoration: none; text-align: left">me​mset() wmemset()</b><span style="text-decoration: none">​</span></th>
 <td class="ms-rteTableOddCol-default" rowspan="1">​memset_s() wmemset_s()</td></tr>
 <tr class="ms-rteTableEvenRow-default"><th class="ms-rteFontFace-5 ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="font-size: 16px; text-align: left">​<span>gets()</span></th>
-<td class="ms-rteTableOddCol-default" rowspan="1">​use fgets() instead</td></tr>
-<tr class="ms-rteTableOddRow-default"><th class="ms-rteThemeForeColor-2-2 ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="text-decoration: none; text-align: left"><b style="text-decoration: none"><span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 115%">sprintf​()</span></b><span style="font-size: 12pt; text-decoration: none; font-family: calibri, sans-serif; line-height: 115%">&#160;</span><b style="text-decoration: none"><span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 115%">vsprintf()&#160;<br/></span></b><span style="font-size: 12pt; text-decoration: none; font-family: calibri, sans-serif; line-height: 18.39px"><b>swprintf()</b></span><b style="text-decoration: none"><span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 18.39px">&#160;</span></b><b style="text-decoration: none"><span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 115%">vswprintf()</span></b><span style="text-decoration: none">​</span></th>
-<td class="ms-rteTableOddCol-default" rowspan="1">​use snprintf() or one of the specialized (non-varg) versions in the safe string library</td></tr>
-<tr class="ms-rteTableEvenRow-default"><th class="ms-rteThemeForeColor-2-2 ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="text-decoration: none; text-align: left"><span class="ms-rteThemeForeColor-5-3" style="text-decoration: none">​</span><b class="ms-rteThemeForeColor-5-3" style="text-decoration: none"><span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 18.39px">snprintf()</span></b><span class="ms-rteThemeForeColor-5-3" style="font-size: 12pt; text-decoration: none; font-family: calibri, sans-serif; line-height: 18.39px">&#160;</span><b><span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 18.39px"><span class="ms-rteThemeForeColor-5-3" style="text-decoration: none">vsnprintf()</span>&#160;​</span></b></th>
-<td class="ms-rteTableOddCol-default" rowspan="1">​Consider using a wrapper function that avoids the vargs construct and uses compile-time checks on the parameters passed into snprintf(). See example functions in the SeCoE&#160;Safe String library.&#160;&#160;</td></tr>
-<tr class="ms-rteTableOddRow-default"><th class="ms-rteFontFace-5 ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="font-size: 16px; text-align: left">​<span>realpath()</span></th>
-<td class="ms-rteTableOddCol-default" rowspan="1">​continue to use realpath() but use NULL for the second parameter to force allocation of an appropriate sized buffer on the heap.</td></tr>
-<tr class="ms-rteTableEvenRow-default"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="text-align: left"><span style="font-size: 16px; font-family: calibri">getwd()</span><br/></th>
-<td class="ms-rteTableOddCol-default" rowspan="1">​use getcwd() instead because it checks the buffer size</td></tr>
-<tr class="ms-rteTableFooterRow-default"><th class="ms-rteTableFooterFirstCol-default ms-rteForeColor-3" rowspan="1" colspan="1" style="text-decoration: none; text-align: left"><span style="text-decoration: none">​</span><b style="text-decoration: none"><span style="font-size: 12pt; font-family: calibri, sans-serif; line-height: 115%">wctomb()&#160;wcrtomb()&#160;wcstombs()<br/>wcsrtombs()&#160;wcsnrtombs()​</span></b></th>
-<td class="ms-rteTableFooterOddCol-default" rowspan="1">​The wide-character to multi-byte string&#160;conversion routines can create buffer overflows, but currently no alternatives are provided. If it is determined that alternatives are needed for Intel code, these will be added to the SeCoE library extensions.&#160;</td></tr></tbody></table>
+<td rowspan="1">​use fgets() instead</td>
+</tr>
+<tr><th rowspan="1" colspan="1" text-align: left">
+<b>
+sprintf​()<br/>
+vsprintf()<br/>
+swprintf()<br/>
+vswprintf()</b></th>
+<td class="ms-rteTableOddCol-default" rowspan="1">​use snprintf() or one of the specialized (non-varg) versions in the safe string library</td>
+</tr>
+<tr><th rowspan="1" colspan="1" text-align: left">
+<b>snprintf()<br/>
+vsnprintf()</b>
+</th>
+<td rowspan="1">​Consider using a wrapper function that avoids the vargs construct and uses compile-time checks on the parameters passed into snprintf(). See example functions in the SeCoE&#160;Safe String library.&#160;&#160;</td>
+</tr>
+<tr><th rowspan="1" colspan="1" text-align: left">​realpath()
+</th>
+<td rowspan="1">​continue to use realpath() but use NULL for the second parameter to force allocation of an appropriate sized buffer on the heap.</td>
+</tr>
+<tr><th rowspan="1" colspan="1" style="text-align: left">
+getwd()<br/></th>
+<td rowspan="1">​use getcwd() instead because it checks the buffer size</td>
+</tr>
+<tr><th rowspan="1" colspan="1" text-align: left">
+<b>wctomb()<br/>wcrtomb()<br/>wcstombs()<br/>wcsrtombs()<br/>wcsnrtombs()</b>
+</th>
+<td rowspan="1">​The wide-character to multi-byte string conversion routines can create buffer overflows, but currently no alternatives are provided. If it is determined that alternatives are needed for Intel code, these will be added to the SeCoE library extensions.&#160;</td></tr></tbody></table>
