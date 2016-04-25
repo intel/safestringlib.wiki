@@ -25,10 +25,9 @@ wcsnlen_s()</td>
 </tr>
 <tr style="text-align: left">
 <th rowspan="1" colspan="1">
-<b>strtok() 
-strtok_r()
-wcstok()
-</b></th>
+<b>strtok()<br/> 
+strtok_r()<br/>
+wcstok()</b></th>
 <td>​strtok_s()</td>
 </tr>
 <tr style="text-align: left">
@@ -40,12 +39,16 @@ wcscat()<br/>wcsncat()</b>
 </tr>
 <tr style="text-align: left">
 <th rowspan="1" colspan="1">
-​<b>strcpy() strncpy()<br/>
-wcscpy() wcsncpy()</b></th>
+​<b>strcpy()<br/>strncpy()<br/>
+wcscpy()<br/>wcsncpy()</b>
+</th>
 <td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strcpy_s>​strcpy_s()</a> strncpy_s(), <strong>strlcpy()</strong><br/>
 wc​scpy_s() wcsncpy_s()<br/></td>
 </tr>
-<tr class="ms-rteTableOddRow-default" style="text-align: left"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1">​​<b class="ms-rteFontFace-5" style="font-size: 16px">memcpy() <span class="ms-rteForeColor-3" style="text-decoration: none">wmemcpy()</span></b></th>
+<tr style="text-align: left">
+<th rowspan="1" colspan="1">
+​​<b>memcpy()<br/>wmemcpy()</b>
+</th>
 <td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-memcpy_s>​memcpy_s()</a> wmemcpy_s()</td>
 </tr>
 <tr><th rowspan="1" colspan="1" style="text-align: left">
@@ -54,16 +57,25 @@ stpncpy()<br/>
 wcpcpy()<br/>
 wcpncpy()</b>
 </th>
-<td class="ms-rteTableOddCol-default">​stpcpy_s() stpncpy_s()<br/>wcpcpy_s() wcpncpy_s()</td></tr>
-<tr class="ms-rteTableOddRow-default"><th class="ms-rteForeColor-3 ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="text-decoration: none; text-align: left"><span style="text-decoration: none">​</span><b class="ms-rteFontFace-5 ms-rteForeColor-3" style="font-size: 16px; text-decoration: none">memmove() wmemmove()</b></th>
-<td class="ms-rteTableOddCol-default">​memmove_s() wmemmove_s()</td></tr>
-<tr class="ms-rteTableEvenRow-default"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="text-align: left"><b class="ms-rteFontFace-5 ms-rteThemeForeColor-5-3" style="font-size: 16px; text-decoration: none">memcmp() wmemcmp()</b><br/></th>
+<td>stpcpy_s() stpncpy_s()<br/>wcpcpy_s() wcpncpy_s()</td>
+</tr>
+<tr><th rowspan="1" colspan="1" text-align: left">
+<b>memmove()<br/>wmemmove()</b></th>
+<td>​memmove_s() wmemmove_s()</td>
+</tr>
+<tr><th rowspan="1" colspan="1" style="text-align: left">
+<b>memcmp()<br/>wmemcmp()</b>
+</th>
 <td rowspan="1">
 <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-memcmp_s>​memcmp_s()</a> wmemcmp_s()</td>
 </tr>
-<tr class="ms-rteTableOddRow-default"><th class="ms-rteThemeForeColor-5-3 ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="text-decoration: none; text-align: left"><b class="ms-rteFontFace-5 ms-rteThemeForeColor-5-3" style="font-size: 16px; text-decoration: none; text-align: left">me​mset() wmemset()</b><span style="text-decoration: none">​</span></th>
-<td class="ms-rteTableOddCol-default" rowspan="1">​memset_s() wmemset_s()</td></tr>
-<tr class="ms-rteTableEvenRow-default"><th class="ms-rteFontFace-5 ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="font-size: 16px; text-align: left">​<span>gets()</span></th>
+<tr><th rowspan="1" colspan="1" text-align: left">
+<b>me​mset()<br/>wmemset()</b>
+</th>
+<td rowspan="1">​memset_s() wmemset_s()</td>
+</tr>
+<tr><th rowspan="1" colspan="1" text-align: left">gets()
+</th>
 <td rowspan="1">​use fgets() instead</td>
 </tr>
 <tr><th rowspan="1" colspan="1" text-align: left">
