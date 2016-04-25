@@ -7,7 +7,7 @@ The following list of functions in the table includes the recommended replacemen
 <th rowspan="1" colspan="1">Replacement Function​</th></tr>
 <tr style="text-align: left">
 <th rowspan="1" colspan="1" style="font-size: 16px">
-<span>​alloca()&#160;_alloca()</span>
+<span>​alloca()<br/>_alloca()</span>
 </th>
 <td>​use malloc() or new() which create memory on the heap, instead of the alloc functions which allocate memory on the stack, as alloc can allow damage to stack frames</td>
 </tr>
@@ -18,7 +18,7 @@ The following list of functions in the table includes the recommended replacemen
 </tr>
 <tr style="text-align: left">
 <th rowspan="1" colspan="1">
-<b>strlen() wcslen()</b>
+<b>strlen()<br/>wcslen()</b>
 </th>
 <td>​<a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strnlen_s>strnlen_s()</a><br/>
 wcsnlen_s()</td>
