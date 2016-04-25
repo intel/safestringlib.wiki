@@ -1,6 +1,7 @@
 ### List of Banned Functions & Safe String Alternatives
 The following list of functions in the table includes the recommended replacement from the Safe Strings library, or for cases where an alternate library function is not available/appropriate, directions for using a function from the standard C library is provided. <br/>
-[Coloring not shown] Banned functions in orange are new additions to the banned C list; functions in blue are not banned, but recommended to be replaced with safer alternatives.
+The table includes the SDL Banned functions, and adds additional functions common in the Linux environment that, although not on the banned list, operate in a similar way to the banned functions and are therefore similarly susceptible to buffer overflow vulnerabilities. Additionally, some functions, though not banned (e.g. memset()), have a recommended replacement that safely validates parameters.<br/>
+The Safe String Library functions provides links to the API Reference page [This is still a work in progress, and not all functions are documented].
 <table width="100%" cellspacing="0">
 <tbody>
 <tr>
