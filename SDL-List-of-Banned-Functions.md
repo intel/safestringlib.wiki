@@ -25,7 +25,8 @@ The following list of functions in the table includes the recommended replacemen
 <tr class="ms-rteTableEvenRow-default" style="text-align: left"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1">​<b class="ms-rteFontFace-5" style="font-size: 16px">strcpy() strncpy()<br/><span class="ms-rteForeColor-3" style="text-decoration: none">wcscpy() wcsncpy()</span></b></th>
 <td class="ms-rteTableOddCol-default">​strcpy_s() strncpy_s(), <strong>strlcpy()</strong><br/>wc​scpy_s() wcsncpy_s()<br/></td></tr>
 <tr class="ms-rteTableOddRow-default" style="text-align: left"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1">​​<b class="ms-rteFontFace-5" style="font-size: 16px">memcpy() <span class="ms-rteForeColor-3" style="text-decoration: none">wmemcpy()</span></b></th>
-<td class="ms-rteTableOddCol-default">​memcpy_s() wmemcpy_s()</td></tr>
+<td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-memcpy_s>​memcpy_s()</a> wmemcpy_s()</td>
+</tr>
 <tr class="ms-rteTableEvenRow-default"><th class="ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="text-align: left">​​<b class="ms-rteFontFace-5 ms-rteForeColor-3" style="font-size: 16px; text-decoration: none">stpcpy() stpncpy()<br/>wcpcpy() wcpncpy()</b></th>
 <td class="ms-rteTableOddCol-default">​stpcpy_s() stpncpy_s()<br/>wcpcpy_s() wcpncpy_s()</td></tr>
 <tr class="ms-rteTableOddRow-default"><th class="ms-rteForeColor-3 ms-rteTableFirstCol-default" rowspan="1" colspan="1" style="text-decoration: none; text-align: left"><span style="text-decoration: none">​</span><b class="ms-rteFontFace-5 ms-rteForeColor-3" style="font-size: 16px; text-decoration: none">memmove() wmemmove()</b></th>
