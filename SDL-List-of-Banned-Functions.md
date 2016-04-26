@@ -74,7 +74,7 @@ wcpncpy()</b>
 <tr><th rowspan="1" colspan="1" text-align: left">
 <b>me​mset()<br/>wmemset()</b>
 </th>
-<td rowspan="1">​memset_s() wmemset_s()</td>
+<td rowspan="1">​<a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-memset_s>memset_s()</a> wmemset_s()</td>
 </tr>
 <tr><th rowspan="1" colspan="1" text-align: left">gets()
 </th>
