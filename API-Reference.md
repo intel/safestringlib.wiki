@@ -306,6 +306,110 @@ All elements following the terminating null character (if any) written by strnca
     strcat_s<br/>
 
 ***
+### NAME: wcscat_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_str_lib.h"
+     errno_t
+     wcscat_s(wchar_t* dest, rsize_t dmax, const wchar_t* src)
+``` 
+<B>DESCRIPTION:</B> <br/>
+The wcscat_s function appends a copy of the wide character string pointed to by src (including the terminating null character) to the end of the string pointed to by dest. The initial wide character from src overwrites the null character at the end of dest.<br/>
+All elements following the terminating null character (if any) written by wcscat_s in the array of dmax characters pointed to by dest take unspecified values when wcscat_s returns.<br/>
+
+<B>EXTENSION TO:</B><br/>
+    ISO/IEC JTC1 SC22 WG14 N1172, Programming languages, environments and system software <br/>
+    interfaces, Extensions to the C Library, Part I: Bounds-checking interfaces<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+    dest      pointer to wide character string that will be extended by src
+              if dmax allows. The string is null terminated.
+              If the resulting concatenated string is less
+              than dmax, the remaining slack space is nulled.
+ 
+     dmax      restricted maximum length of the resulting dest,
+               including the null
+ 
+     src       pointer to the string that will be concatenated
+               to string dest
+
+<B>OUTPUT PARAMETERS:</B><br/>
+   dest      is updated<br/>
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *    Neither dest nor src shall be a null pointer
+ *    dmax shall not equal zero
+ *    dmax shall not be greater than RSIZE_STR_MAX
+ *    dmax shall be greater than wcsnlen_s(src,m).
+ *    Copying shall not take place between objects that overlap
+ *    If there is a runtime-constraint violation, then if dest is not a null pointer and dmax is greater than zero and not greater than RSIZE_MAX, then wcscat_s nulls dest.
+
+<B>RETURN VALUE:</B><br/>
+ *     EOK        successful operation, all the characters from src were appended to dest and the result in dest is null terminated.
+ *     ESNULLP    NULL pointer
+ *     ESZEROL    zero length
+ *     ESLEMAX    length exceeds max limit
+ *     ESUNTERM   dest not terminated
+ 
+<B>ALSO SEE:</B><br/>
+    strcat_s, strncat_s(), strcpy_s(), strncpy_s()<br/>
+
+***
+### NAME: wcsncat_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_str_lib.h"
+     errno_t
+     wcsncat_s(wchar_t *dest, rsize_t dmax, const wchar_t *src, rsize_t slen)
+``` 
+<B>DESCRIPTION:</B> <br/>
+ The wcsncat_s function appends a copy of (at most) the first slen wide characters pointed to by src to the end of the string pointed to by dest and terminates the string with the null character. If less than slen wide characters are in the string src, the function stops copying after the null terminator is copied to dest. The initial character from src overwrites the null character at the end of dest.<br/>
+All elements following the terminating null character (if any) written by strncat_s in the array of dmax characters pointed to by dest take unspecified values when strncat_s returns. <br/>
+
+<B>EXTENSION TO:</B><br/>
+    ISO/IEC JTC1 SC22 WG14 N1172, Programming languages, environments and system software <br/>
+    interfaces, Extensions to the C Library, Part I: Bounds-checking interfaces<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+    dest      pointer to string that will be extended by src
+              if dmax allows. The string is null terminated.
+              If the resulting concatenated string is less
+              than dmax, the remaining slack space is nulled.
+ 
+    max       restricted maximum length of the resulting dest,
+              including the null
+ 
+    src       pointer to the string that will be concatenated
+              to string dest
+ 
+    slen      maximum characters to append
+
+<B>OUTPUT PARAMETERS:</B><br/>
+   dest      updated string<br/>
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *    Neither dest nor src shall be a null pointer
+ *    dmax shall not equal zero
+ *    dmax shall not be greater than RSIZE_STR_MAX
+ *    dmax shall be greater than wcsnlen_s(src,m).
+ *    Copying shall not take place between objects that overlap
+ *    If there is a runtime-constraint violation, then if dest is not a null pointer and dmax is greater than zero and not greater than RSIZE_MAX, then wcsncat_s sets dest[0] to the null character.
+
+<B>RETURN VALUE:</B><br/>
+ *     EOK        successful operation, all the characters from src were appended to dest and the result in dest is null terminated.
+ *     ESNULLP    NULL pointer
+ *     ESZEROL    zero length
+ *     ESLEMAX    length exceeds max limit
+ *     ESUNTERM   dest not terminated
+ 
+<B>ALSO SEE:</B><br/>
+    strcat_s, strncat_s, wcscat_s<br/>
+
+***
 ### NAME: strnlen_s
 
 <B>SYNOPSIS:</B><br/>
