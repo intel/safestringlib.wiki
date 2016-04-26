@@ -527,6 +527,53 @@ In all cases, the strtok_s function stores sufficient information in the pointer
     memcpy16_s(), memcpy32_s(), memmove_s(), memmove16_s(), memmove32_s()<br/>
 
 ***
+###NAME: wmemcpy_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_mem_lib.h"
+     errno_t
+     wmemcpy_s(wchar_t* dest, rsize_t dmax, const wchar_t* src, rsize_t smax)
+``` 
+<B>DESCRIPTION:</B> <br/>
+    This function copies at most smax wide characters from src to dest, up to dmax.<br/>
+
+<B>EXTENSION TO:</B><br/>
+    ISO/IEC JTC1 SC22 WG14 N1172, Programming languages, environments and system software <br/>
+    interfaces, Extensions to the C Library, Part I: Bounds-checking interfaces<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+     dest      pointer to memory that will be replaced by src.
+ 
+     dmax      maximum length of the resulting dest
+ 
+     src       pointer to the memory that will be copied to dest
+ 
+     smax      maximum number of wide characters of src to copy
+
+<B>OUTPUT PARAMETERS:</B><br/>
+   dest is updated<br/>
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *    Neither dest nor src shall be a null pointer.
+ *    Neither dmax nor smax shall be zero.
+ *    dmax shall not be greater than RSIZE_MAX_MEM.
+ *    smax shall not be greater than dmax.
+ *    Copying shall not take place between regions that overlap.
+ *    If there is a runtime-constraint violation, the wmemcpy_s function stores zeros in the first dmax wide characters of the region pointed to by dest, if dest is not a null pointer, and smax is valid.
+
+<B>RETURN VALUE:</B><br/>
+ *    EOK        successful operation
+ *    ESNULLP    NULL pointer
+ *    ESZEROL    zero length
+ *    ESLEMAX    length exceeds max limit
+ *    ESOVRLP    source memory overlaps destination 
+
+<B>ALSO SEE:</B><br/>
+    memcpy16_s(), memcpy32_s(), memmove_s(), memmove16_s(), memmove32_s(), memcpy_s(), wmemmove_s()<br/>
+
+***
 ###NAME: memmove_s
 
 <B>SYNOPSIS:</B><br/>
