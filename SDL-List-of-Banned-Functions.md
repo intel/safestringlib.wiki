@@ -51,7 +51,7 @@ wcscpy()<br/>wcsncpy()</b>
 <th rowspan="1" colspan="1">
 ​​<b>memcpy()<br/>wmemcpy()</b>
 </th>
-<td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-memcpy_s>​memcpy_s()</a> wmemcpy_s()</td>
+<td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-memcpy_s>​memcpy_s()</a> <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wmemcpy_s>wmemcpy_s()</a></td>
 </tr>
 <tr><th rowspan="1" colspan="1" style="text-align: left">
 ​​<b>stpcpy()<br/>
