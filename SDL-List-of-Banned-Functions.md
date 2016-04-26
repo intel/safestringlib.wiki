@@ -16,7 +16,7 @@ The Safe String Library functions provides links to the API Reference page [This
 <tr  style="text-align: left">
 <th rowspan="1" colspan="1">
 ​<b>scanf()<br/>wscanf()<br/>sscanf()<br/>swscanf()<br/>vscanf()<br/>vsscanf()</b></th>
-<td>​use fgets() instand of scanf() functions</td>
+<td>​use fgets() instead of scanf() functions</td>
 </tr>
 <tr style="text-align: left">
 <th rowspan="1" colspan="1">
