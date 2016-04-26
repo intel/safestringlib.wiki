@@ -63,7 +63,7 @@ wcpncpy()</b>
 </tr>
 <tr><th rowspan="1" colspan="1" text-align: left">
 <b>memmove()<br/>wmemmove()</b></th>
-<td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-memmove_s>​memmove_s()</a> wmemmove_s()</td>
+<td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-memmove_s>​memmove_s()</a> <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wmemmove_s>wmemmove_s()</a></td>
 </tr>
 <tr><th rowspan="1" colspan="1" style="text-align: left">
 <b>memcmp()<br/>wmemcmp()</b>
