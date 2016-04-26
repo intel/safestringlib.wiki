@@ -524,6 +524,47 @@ This function differs from memcpy_s in that it allows overlap between src and de
     memmove16_s(), memmove32_s(), memcpy_s(), memcpy16_s(), memcpy32_s()<br/>
 
 ***
+###NAME: memset_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_mem_lib.h"
+     errno_t
+     memset_s(void *dest, rsize_t len, uint8_t value)
+``` 
+<B>DESCRIPTION:</B> <br/>
+The memset_s function sets len bytes starting at dest to the specified value.
+
+<B>EXTENSION TO:</B><br/>
+    ISO/IEC JTC1 SC22 WG14 N1172, Programming languages, environments and system software <br/>
+    interfaces, Extensions to the C Library, Part I: Bounds-checking interfaces<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+     dest      pointer to memory that will be set to the value.
+ 
+     len       number of bytes to be set
+ 
+     value     byte value
+
+<B>OUTPUT PARAMETERS:</B><br/>
+   dest is updated<br/>
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *    dest shall not be a null pointer.
+ *    len shall not be zero or greater than RSIZE_MAX_MEM.
+ *    If there is a runtime-constraint violation, the operation is not performed.
+
+<B>RETURN VALUE:</B><br/>
+ *    EOK        successful operation
+ *    ESNULLP    NULL pointer
+ *    ESZEROL    zero length
+ *    ESLEMAX    length exceeds max limit 
+
+<B>ALSO SEE:</B><br/>
+    memset16_s(), memset32_s()<br/>
+
+***
 ###NAME: wcsnlen_s
 
 <B>SYNOPSIS:</B><br/>
