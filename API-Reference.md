@@ -180,7 +180,7 @@ The function returns a pointer to the end of the string in dest - that is to the
       dest      updated<br/>
       err       updated as follows:<br/>
  *   EOK        successful operation, the characters in src were copied into dest, the result is null terminated, and dest is returned to point to the first null at end of dest
-On error, NULL is returned and err is set to one of the following:
+ *   <B>On error, NULL is returned and err is set to one of the following:</B>
  *   ESNULLP    NULL pointer
  *   ESZEROL    zero length
  *   ESLEMAX    length exceeds max limit
