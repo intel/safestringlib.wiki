@@ -431,6 +431,55 @@ In all cases, the strtok_s function stores sufficient information in the pointer
     memcmp16_s(), memcmp32_s()<br/>
 
 ***
+### NAME: wmemcmp_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_mem_lib.h"
+     errno_t
+     wmemcmp_s(const wchar_t *dest, rsize_t dmax,
+               const wchar_t *src,  rsize_t smax, int *diff)
+``` 
+<B>DESCRIPTION:</B> <br/>
+    Compares wide-character strings until they differ, and their difference is returned in diff.  If the wide character string is the same, diff=0.<br/>
+
+<B>EXTENSION TO:</B><br/>
+    ISO/IEC JTC1 SC22 WG14 N1172, Programming languages, environments and system software <br/>
+    interfaces, Extensions to the C Library, Part I: Bounds-checking interfaces<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+    dest      pointer to memory to compare against
+
+    dmax      maximum length of dest, in uint32_t
+
+    src       pointer to the source memory to compare with dest
+
+    smax      length of src, in uint32_t
+
+   *diff      pointer to the diff which is an integer greater than, equal to or less than zero according to
+              whether the object pointed to by dest is greater than, equal to or less than the object
+              pointed to by src.
+
+<B>OUTPUT PARAMETERS:</B><br/>
+   none<br/>
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *  Neither dest nor src shall be a null pointer.<br/>
+ *  Neither dmax nor smax shall be zero.<br/>
+ *  dmax shall not be greater than RSIZE_MAX_MEM.<br/>
+ *  smax shall not be greater than dmax.<br/>
+
+<B>RETURN VALUE:</B><br/>
+ *    EOK        successful operation
+ *    ESNULLP    NULL pointer
+ *    ESZEROL    zero length
+ *    ESLEMAX    length exceeds max limit
+ 
+<B>ALSO SEE:</B><br/>
+    memcmp_s(), memcmp16_s(), memcmp32_s()<br/>
+
+***
 ###NAME: memcpy_s
 
 <B>SYNOPSIS:</B><br/>
