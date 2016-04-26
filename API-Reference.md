@@ -1041,4 +1041,112 @@ When SAFECLIB_STR_NULL_SLACK is defined to be true (#DEFINE), then the dest arra
     strcpy_s, strcat_s(), strncat_s(), strncpy_s(), wcscat_s(), wcsncat_s(), wcscpy_s()
 
 ***
+### NAME: wcpcpy_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_str_lib.h"
+     wchar_t *
+     wcpcpy_s(wchar_t* dest, rsize_t dmax, const wchar_t* src, errno_t *err)
+``` 
+<B>DESCRIPTION:</B> <br/>
+The wcpcpy_s function copies the wide character string pointed to by src (including the terminating null character) into the array pointed to by dest, and returns a pointer to the end of the wide character string. All elements following the terminating null character (if any) written by wcpcpy_s in the array of dmax characters pointed to by dest are nulled when wcpcpy_s returns.
+
+<B>EXTENSION TO:</B><br/>
+    ISO/IEC JTC1 SC22 WG14 N1172, Programming languages, environments and system software <br/>
+    interfaces, Extensions to the C Library, Part I: Bounds-checking interfaces<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+      dest      pointer to string that will be replaced by src.
+ 
+      dmax      restricted maximum length of dest
+ 
+      src       pointer to the wide character string that will be copied to dest
+
+      err       the error code upon error, or EOK if successful
+
+<B>OUTPUT PARAMETERS:</B><br/>
+      dest      updated<br/>
+      err       updated as follows:<br/>
+ *   EOK        successful operation, the characters in src were copied into dest and the result is null terminated.
+ *   ESNULLP    NULL pointer
+ *   ESZEROL    zero length
+ *   ESLEMAX    length exceeds max limit
+ *   ESOVRLP    strings overlap
+ *   ESNOSPC    not enough space to copy src
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *    Neither dest nor src shall be a null pointer.
+ *    dmax shall not be greater than RSIZE_MAX_STR.
+ *    dmax shall not equal zero.
+ *    dmax shall be greater than wcsnlen_s(src, dmax).
+ *    Copying shall not take place between objects that overlap.
+ *    If there is a runtime-constraint violation, then if dest is not a null pointer and dmax is greater than zero and not greater than RSIZE_MAX_STR, then wcpcpy_s nulls dest.
+
+<B>RETURN VALUE:</B><br/>
+ a wchar_t pointer to the terminating null at the end of dest
+
+<B>ALSO SEE:</B><br/>
+    wcscpy_s(), wcscat_s(), wcsncat_s(), wcsncpy_s()<br/>
+    strpcpy_s(), strcpy_s, strcat_s(), strncat_s(), strncpy_s(), wcscat_s()
+
+***
+### NAME: wcpncpy_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_str_lib.h"
+     wchar_t *
+     wcpncpy_s(wchar_t* dest, rsize_t dmax, const wchar_t* src, rsize_t slen, errno_t *err)
+``` 
+<B>DESCRIPTION:</B> <br/>
+The wcpncpy_s function copies not more than slen successive wide characters (characters that follow a null character are not copied) from the array pointed to by src (including the terminating null character) into the array pointed to by dest, and returns a pointer to the end of the wide character string. If no null character was copied from src, then dest[slen] is set to a null character.<br/>
+All elements following the terminating null character (if any) written by wcpncpy_s in the array of dmax characters pointed to by dest are nulled when wcpncpy_s returns.<br/>
+
+<B>EXTENSION TO:</B><br/>
+    ISO/IEC JTC1 SC22 WG14 N1172, Programming languages, environments and system software <br/>
+    interfaces, Extensions to the C Library, Part I: Bounds-checking interfaces<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+      dest      pointer to string that will be replaced by src.
+                The resulting string is null terminated.
+ 
+      dmax      restricted maximum length of the resulting dest
+                including the null 
+
+      src       pointer to the wide character string that will be copied to dest
+
+      slen      the maximum number of wide characters to copy from src.
+
+      err       the error code upon error, or EOK if successful
+
+<B>OUTPUT PARAMETERS:</B><br/>
+      dest      updated<br/>
+      err       updated as follows:<br/>
+ *   EOK        successful operation, the characters in src were copied into dest and the result is null terminated.
+ *   ESNULLP    NULL pointer
+ *   ESZEROL    zero length
+ *   ESLEMAX    length exceeds max limit
+ *   ESOVRLP    strings overlap
+ *   ESNOSPC    not enough space to copy src
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *    Neither dest nor src shall be a null pointer.
+ *    Neither dmax nor slen shall be equal to zero.
+ *    Neither dmax nor slen shall be greater than RSIZE_MAX_STR.
+ *    If slen is either greater than or equal to dmax, then dmax should be more than wcsnlen_s(src,dmax)+wcsnlen_s(dest,dmax)
+ *    Copying shall not take place between objects that overlap.
+ *    If there is a runtime-constraint violation, then if dest is not a null pointer and dmax is greater than zero and not greater than RSIZE_MAX_STR, then wcpncpy_s nulls dest.
+
+<B>RETURN VALUE:</B><br/>
+ a wchar_t pointer to the terminating null at the end of dest
+
+<B>ALSO SEE:</B><br/>
+    wcpcpy_s(), wcscpy_s(), wcscat_s(), wcsncat_s(), wcsncpy_s()<br/>
+    strpcpy_s(), strcpy_s, strcat_s(), strncat_s(), strncpy_s(), wcscat_s()
+
+***
+
 
