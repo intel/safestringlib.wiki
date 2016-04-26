@@ -63,7 +63,7 @@ wcpncpy()</b>
 </tr>
 <tr><th rowspan="1" colspan="1" text-align: left">
 <b>memmove()<br/>wmemmove()</b></th>
-<td>​memmove_s() wmemmove_s()</td>
+<td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-memmove_s>​memmove_s()</a> wmemmove_s()</td>
 </tr>
 <tr><th rowspan="1" colspan="1" style="text-align: left">
 <b>memcmp()<br/>wmemcmp()</b>
@@ -86,7 +86,7 @@ sprintf​()<br/>
 vsprintf()<br/>
 swprintf()<br/>
 vswprintf()</b></th>
-<td class="ms-rteTableOddCol-default" rowspan="1">​use snprintf() or one of the specialized (non-varg) versions in the safe string library</td>
+<td rowspan="1">​use snprintf() or one of the specialized (non-varg) versions in the safe string library</td>
 </tr>
 <tr><th rowspan="1" colspan="1" text-align: left">
 <b>snprintf()<br/>
