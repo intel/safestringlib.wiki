@@ -69,7 +69,7 @@ wcpncpy()</b>
 <b>memcmp()<br/>wmemcmp()</b>
 </th>
 <td rowspan="1">
-<a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-memcmp_s>​memcmp_s()</a> wmemcmp_s()</td>
+<a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-memcmp_s>​memcmp_s()</a> <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wmemcmp_s>wmemcmp_s()</a></td>
 </tr>
 <tr><th rowspan="1" colspan="1" text-align: left">
 <b>me​mset()<br/>wmemset()</b>
