@@ -563,6 +563,46 @@ The memset_s function sets len bytes starting at dest to the specified value.
 
 <B>ALSO SEE:</B><br/>
     memset16_s(), memset32_s()<br/>
+***
+###NAME: wmemset_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_mem_lib.h"
+     errno_t
+     wmemset_s(wchar_t *dest, wchar_t value, rsize_t len)
+``` 
+<B>DESCRIPTION:</B> <br/>
+The wmemset_s function sets len number of wide characters starting at dest to the specified value.
+
+<B>EXTENSION TO:</B><br/>
+    ISO/IEC JTC1 SC22 WG14 N1172, Programming languages, environments and system software <br/>
+    interfaces, Extensions to the C Library, Part I: Bounds-checking interfaces<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+     dest      pointer to memory that will be set to the value.
+ 
+     value     byte value
+ 
+     len       number of wide characters to be set
+
+<B>OUTPUT PARAMETERS:</B><br/>
+   dest is updated<br/>
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *    dest shall not be a null pointer.
+ *    len shall not be zero or greater than RSIZE_MAX_MEM/sizeof(wchar_t).
+ *    If there is a runtime-constraint violation, the operation is not performed.
+
+<B>RETURN VALUE:</B><br/>
+ *    EOK        successful operation
+ *    ESNULLP    NULL pointer
+ *    ESZEROL    zero length
+ *    ESLEMAX    length exceeds max limit 
+
+<B>ALSO SEE:</B><br/>
+    memset_s(), memset16_s(), memset32_s()<br/>
 
 ***
 ###NAME: wcsnlen_s
