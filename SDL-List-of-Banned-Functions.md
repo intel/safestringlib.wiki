@@ -45,7 +45,7 @@ wcscat()<br/>wcsncat()</b>
 wcscpy()<br/>wcsncpy()</b>
 </th>
 <td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strcpy_s>​strcpy_s()</a> <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strncpy_s>strncpy_s()</a>, <strong>strlcpy()</strong><br/>
-<a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wcscpy_s>wc​scpy_s()</a>, wcsncpy_s()<br/></td>
+<a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wcscpy_s>wc​scpy_s()</a>, <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wcsncpy_s>wcsncpy_s()</a><br/></td>
 </tr>
 <tr style="text-align: left">
 <th rowspan="1" colspan="1">
