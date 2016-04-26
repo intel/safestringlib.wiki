@@ -573,6 +573,53 @@ This function differs from memcpy_s in that it allows overlap between src and de
     memmove16_s(), memmove32_s(), memcpy_s(), memcpy16_s(), memcpy32_s()<br/>
 
 ***
+###NAME: wmemmove_s
+
+<B>SYNOPSIS:</B><br/>
+```C
+     #include "safe_mem_lib.h"
+     errno_t
+     wmemmove_s(wchar_t* dest, rsize_t dmax, const wchar_t* src, size_t smax)
+``` 
+<B>DESCRIPTION:</B> <br/>
+The wmemmove_s function copies smax wide characters from the region pointed to by src into the region pointed to by dest. This copying takes place as if the smax wide characters from the region pointed to by src are first copied into a temporary array of smax wide characters that does not overlap the region pointed to by dest or src, and then the smax wide characters from the temporary array are copied into the object region to by dest.<br/>
+This function differs from memcpy_s in that it allows overlap between src and dest buffers.<br/>
+This function differs from memmove_s in that it copies wide characters instead of bytes.
+
+<B>EXTENSION TO:</B><br/>
+    ISO/IEC JTC1 SC22 WG14 N1172, Programming languages, environments and system software <br/>
+    interfaces, Extensions to the C Library, Part I: Bounds-checking interfaces<br/>
+
+<B>INPUT PARAMETERS:</B><br/>
+
+     dest      pointer to memory that will be replaced by src.
+ 
+     dmax      maximum length of resulting wide characters in dest
+ 
+     src       pointer to the memory that will be copied to dest
+ 
+     smax      maximum number of wide characters of src that can be copied
+
+<B>OUTPUT PARAMETERS:</B><br/>
+   dest is updated<br/>
+ 
+<B>RUNTIME CONSTRAINTS:</B><br/>
+ *    Neither dest nor src shall be a null pointer.
+ *    Neither dmax nor smax shall be zero.
+ *    dmax shall not be greater than RSIZE_MAX_MEM/sizeof(wchar_t).
+ *    smax shall not be greater than dmax.
+ *    If there is a runtime-constraint violation, the memmove_s function stores zeros in the first dmax characters of the region pointed to by dest, if dest is not a null pointer, and dmax is not greater than RSIZE_MAX_MEM/sizeof(wchar_t).
+
+<B>RETURN VALUE:</B><br/>
+ *    EOK        successful operation
+ *    ESNULLP    NULL pointer
+ *    ESZEROL    zero length
+ *    ESLEMAX    length exceeds max limit 
+
+<B>ALSO SEE:</B><br/>
+    wmemcpy_s(), memmove16_s(), memmove32_s(), memcpy_s(), memcpy16_s(), memcpy32_s()<br/>
+
+***
 ###NAME: memset_s
 
 <B>SYNOPSIS:</B><br/>
