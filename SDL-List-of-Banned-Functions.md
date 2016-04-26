@@ -59,7 +59,7 @@ stpncpy()<br/>
 wcpcpy()<br/>
 wcpncpy()</b>
 </th>
-<td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-stpcpy_s>stpcpy_s()</a>, <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-stpncpy_s>stpncpy_s()</a><br/>wcpcpy_s(), wcpncpy_s()</td>
+<td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-stpcpy_s>stpcpy_s()</a>, <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-stpncpy_s>stpncpy_s()</a><br/><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wcpcpy_s>wcpcpy_s()</a>, <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wcpcpy_s>wcpncpy_s()</a></td>
 </tr>
 <tr><th rowspan="1" colspan="1" text-align: left">
 <b>memmove()<br/>wmemmove()</b></th>
