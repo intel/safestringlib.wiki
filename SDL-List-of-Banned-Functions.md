@@ -37,14 +37,14 @@ wcstok()</b></th>
 ​<b>strcat()<br/>strncat()<br/>
 wcscat()<br/>wcsncat()</b>
 </th>
-<td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strcat_s>strcat_s()</a>, <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strncat_s>​strncat_s()</a>, <strong>strlcat()</strong><br/><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wcscat_s>wcscat_s()</a>, <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wcsncat_s>wcsncat_s()</a></td>
+<td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strcat_s>strcat_s()</a>, <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strncat_s>​strncat_s()</a>, <strong>strlcat()*</strong><br/><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wcscat_s>wcscat_s()</a>, <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wcsncat_s>wcsncat_s()</a></td>
 </tr>
 <tr style="text-align: left">
 <th rowspan="1" colspan="1">
 ​<b>strcpy()<br/>strncpy()<br/>
 wcscpy()<br/>wcsncpy()</b>
 </th>
-<td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strcpy_s>​strcpy_s()</a> <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strncpy_s>strncpy_s()</a>, <strong>strlcpy()</strong><br/>
+<td><a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strcpy_s>​strcpy_s()</a> <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-strncpy_s>strncpy_s()</a>, <strong>strlcpy()*</strong><br/>
 <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wcscpy_s>wc​scpy_s()</a>, <a href=https://github.com/01org/safestringlib/wiki/API-Reference#name-wcsncpy_s>wcsncpy_s()</a><br/></td>
 </tr>
 <tr style="text-align: left">
@@ -106,3 +106,5 @@ getwd()<br/></th>
 <b>wctomb()<br/>wcrtomb()<br/>wcstombs()<br/>wcsrtombs()<br/>wcsnrtombs()<br/></b>
 </th>
 <td rowspan="1">​The wide-character to multi-byte string conversion routines can create buffer overflows, but currently no alternatives are provided. If enough requests are made that indicate these functions are in wide use and safer alternatives are needed, these functions may be added to the library extensions.</td></tr></tbody></table>
+<br/>
+Note *: strlcpy() and strlcat() are not provided in the Safe String Library, but are functions often found in the kernel library, and provide safe string operation, meaning that they do not overrun the buffer size, and they always NULL terminate the result, and the length of the composed string is also returned. Again, strlcpy() and strlcat() are NOT included in the Safe String Library, but may be found in your version of Linux standard libraries.
