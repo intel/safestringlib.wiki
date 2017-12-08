@@ -13,5 +13,6 @@ The Safe String Library contains replacements for these SDL banned C functions a
 ### The Banned C Library Functions
 <b><I>Linux-type<I/></b> operating systems provide a base C library that includes many of the SDL banned functions. The specific list of banned functions is provided in this <a href=https://github.com/01org/safestringlib/wiki/SDL-List-of-Banned-Functions>table</a>. These functions​ should not be used, but instead replacement functions should be utilized from The Safe String Library (see details on the API pages).
 
-
+### Secure Development Practices
+This code base includes a set of unit test functions that are used to validate the assumptions implemented in the secure operations. Additionally, this code base has been run through Klocwork Static Code Analysis, and any issues were fixed.
 
