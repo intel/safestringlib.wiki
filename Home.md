@@ -16,3 +16,5 @@ The Safe String Library contains replacements for these SDL banned C functions a
 ### Secure Development Practices
 This code base includes a set of unit test functions that are used to validate the assumptions implemented in the secure operations. Additionally, this code base has been run through Klocwork Static Code Analysis, and any issues were fixed.
 
+### Security Issues and Errata
+None reported.
