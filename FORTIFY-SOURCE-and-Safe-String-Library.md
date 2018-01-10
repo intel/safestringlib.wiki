@@ -1,7 +1,7 @@
 I've had some questions regarding FORTIFY_SOURCE and whether that is a replacement for this library. What is the benefit of the Safe String Library over FORTIFY_SOURCE
 
 ## What is FORTIFY_SOURCE
-For a quick read, check out this RedHat post: [FORTIFY SOURCE Explanation](https://access.redhat.com/blogs/766093/posts/1976213) and [Deep Dive into FORTIFY SOURCE](http://cyber-itl.org/blog-1/2016/8/11/fortify-source-a-deeper-dive-into-the-data)
+For a quick read, check out this RedHat post: [FORTIFY SOURCE Explanation](https://access.redhat.com/blogs/766093/posts/1976213) and [Deep Dive into FORTIFY SOURCE](http://cyber-itl.org/blog-1/2016/8/11/fortify-source-a-deeper-dive-into-the-data).
 Basically FORTIFY_SOURCE is a GCC compiler flag that adds check code into certain calls that could cause buffer overflows, and then stops that code from executing.
 
 Fortify SOURCE works on only a few functions, including: 
