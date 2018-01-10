@@ -4,7 +4,7 @@ I've had some questions regarding FORTIFY_SOURCE and whether that is a replaceme
 For a quick read, check out this RedHat post: [FORTIFY SOURCE Explanation](https://access.redhat.com/blogs/766093/posts/1976213) and [Deep Dive into FORTIFY SOURCE](http://cyber-itl.org/blog-1/2016/8/11/fortify-source-a-deeper-dive-into-the-data).
 Basically FORTIFY_SOURCE is a GCC compiler flag that adds check code into certain calls that could cause buffer overflows, and then stops that code from executing.
 
-Fortify SOURCE works on only a few functions, including: 
+FORTIFY SOURCE works on only a few functions, including: 
 memcpy, mempcpy, memmove, memset, strcpy, stpcpy, strncpy, strcat, strncat, sprintf, vsprintf, snprintf, vsnprintf, gets
 
 Also, while the compiler attempts to make replacements, it can't always do so, and then fails silently. So your some of your usages of supported functions may not actually be protected.
