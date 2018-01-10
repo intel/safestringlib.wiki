@@ -7,7 +7,7 @@ Basically FORTIFY_SOURCE is a GCC compiler flag that adds check code into certai
 FORTIFY SOURCE works on only a few functions, including: 
 `memcpy, mempcpy, memmove, memset, strcpy, stpcpy, strncpy, strcat, strncat, sprintf, vsprintf, snprintf, vsnprintf, gets`
 
-Also, while the compiler attempts to make replacements, it can't always do so, and then fails silently. So your some of your usages of supported functions may not actually be protected.
+Also, while the compiler attempts to make replacements, it can't always do so, and then fails silently. So some of your usages of replaceable functions may not actually be protected.
 
 Finally, if a buffer overflow does occur on a protected (fortified) function, an exception is thrown halting your program.
 
