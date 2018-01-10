@@ -5,7 +5,7 @@ For a quick read, check out this RedHat post: [FORTIFY SOURCE Explanation](https
 Basically FORTIFY_SOURCE is a GCC compiler flag that adds check code into certain calls that could cause buffer overflows, and then stops that code from executing.
 
 FORTIFY SOURCE works on only a few functions, including: 
-memcpy, mempcpy, memmove, memset, strcpy, stpcpy, strncpy, strcat, strncat, sprintf, vsprintf, snprintf, vsnprintf, gets
+`memcpy, mempcpy, memmove, memset, strcpy, stpcpy, strncpy, strcat, strncat, sprintf, vsprintf, snprintf, vsnprintf, gets`
 
 Also, while the compiler attempts to make replacements, it can't always do so, and then fails silently. So your some of your usages of supported functions may not actually be protected.
 
