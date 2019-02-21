@@ -778,7 +778,7 @@ This function differs from memcpy_s in that it allows overlap between src and de
     memmove16_s(), memmove32_s(), memcpy_s(), memcpy16_s(), memcpy32_s()<br/>
 
 ***
-###NAME: wmemmove_s
+### NAME: wmemmove_s
 
 <B>SYNOPSIS:</B><br/>
 ```C
@@ -825,7 +825,7 @@ This function differs from memmove_s in that it copies wide characters instead o
     wmemcpy_s(), memmove16_s(), memmove32_s(), memcpy_s(), memcpy16_s(), memcpy32_s()<br/>
 
 ***
-###NAME: memset_s
+### NAME: memset_s
 
 <B>SYNOPSIS:</B><br/>
 ```C
@@ -865,7 +865,7 @@ The memset_s function sets len bytes starting at dest to the specified value.
 <B>ALSO SEE:</B><br/>
     memset16_s(), memset32_s()<br/>
 ***
-###NAME: wmemset_s
+### NAME: wmemset_s
 
 <B>SYNOPSIS:</B><br/>
 ```C
@@ -906,7 +906,7 @@ The wmemset_s function sets len number of wide characters starting at dest to th
     memset_s(), memset16_s(), memset32_s()<br/>
 
 ***
-###NAME: wcsnlen_s
+### NAME: wcsnlen_s
 
 <B>SYNOPSIS:</B><br/>
 ```C
