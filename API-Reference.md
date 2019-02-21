@@ -638,7 +638,7 @@ In all cases, the strtok_s function stores sufficient information in the pointer
     memcmp_s(), memcmp16_s(), memcmp32_s()<br/>
 
 ***
-###NAME: memcpy_s
+### NAME: memcpy_s
 
 <B>SYNOPSIS:</B><br/>
 ```C
@@ -685,7 +685,7 @@ In all cases, the strtok_s function stores sufficient information in the pointer
     memcpy16_s(), memcpy32_s(), memmove_s(), memmove16_s(), memmove32_s()<br/>
 
 ***
-###NAME: wmemcpy_s
+### NAME: wmemcpy_s
 
 <B>SYNOPSIS:</B><br/>
 ```C
@@ -732,7 +732,7 @@ In all cases, the strtok_s function stores sufficient information in the pointer
     memcpy16_s(), memcpy32_s(), memmove_s(), memmove16_s(), memmove32_s(), memcpy_s(), wmemmove_s()<br/>
 
 ***
-###NAME: memmove_s
+### NAME: memmove_s
 
 <B>SYNOPSIS:</B><br/>
 ```C
